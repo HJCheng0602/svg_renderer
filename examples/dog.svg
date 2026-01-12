@@ -1,0 +1,53 @@
+<svg width="720" height="720" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="720" height="720" fill="#81C784" />
+  
+  <rect x="100" y="100" width="60" height="20" fill="#FFFFFF" opacity="0.4" />
+  <circle cx="100" cy="110" r="15" fill="#FFFFFF" opacity="0.4" />
+  <circle cx="160" cy="110" r="15" fill="#FFFFFF" opacity="0.4" />
+  
+  <rect x="600" y="600" width="60" height="20" fill="#FFFFFF" opacity="0.4" />
+  <circle cx="600" cy="610" r="15" fill="#FFFFFF" opacity="0.4" />
+  <circle cx="660" cy="610" r="15" fill="#FFFFFF" opacity="0.4" />
+
+  <path d="M 360 300 C 380 250 420 200 440 220 C 460 240 420 280 400 320" 
+        fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" />
+
+  <path d="M 260 720 L 280 550 C 280 500 440 500 440 550 L 460 720 Z" 
+        fill="#FFFFFF" stroke="#4E342E" stroke-width="4" />
+
+  <rect x="275" y="550" width="170" height="25" fill="#F44336" />
+  <circle cx="360" cy="580" r="15" fill="#FFD700" stroke="#FBC02D" stroke-width="2" />
+
+  <path d="
+    M 220 300 
+    C 150 300 100 350 100 450 
+    C 100 520 150 550 180 500
+    C 200 450 220 350 240 320
+    Z" 
+    fill="#6D4C41" stroke="#4E342E" stroke-width="3" />
+
+  <path d="
+    M 500 300 
+    C 570 300 620 350 620 450 
+    C 620 520 570 550 540 500
+    C 520 450 500 350 480 320
+    Z" 
+    fill="#6D4C41" stroke="#4E342E" stroke-width="3" />
+
+  <ellipse cx="360" cy="380" rx="200" ry="160" fill="#FFFFFF" stroke="#4E342E" stroke-width="4" />
+
+  <circle cx="280" cy="350" r="55" fill="#6D4C41" />
+
+  <ellipse cx="280" cy="350" rx="20" ry="30" fill="#000000" />
+  <circle cx="290" cy="340" r="8" fill="#FFFFFF" /> <ellipse cx="440" cy="350" rx="20" ry="30" fill="#000000" />
+  <circle cx="450" cy="340" r="8" fill="#FFFFFF" /> <path d="M 330 420 L 390 420 C 390 450 330 450 330 420 Z" fill="#212121" />
+  <ellipse cx="345" cy="425" rx="8" ry="4" fill="#FFFFFF" opacity="0.4" /> <path d="M 360 450 L 360 470" fill="none" stroke="#4E342E" stroke-width="3" />
+  <path d="M 360 470 C 340 500 300 480 290 460" fill="none" stroke="#4E342E" stroke-width="3" stroke-linecap="round" />
+  <path d="M 360 470 C 380 500 420 480 430 460" fill="none" stroke="#4E342E" stroke-width="3" stroke-linecap="round" />
+
+  <path d="M 340 480 C 340 520 380 520 380 480 Z" fill="#F06292" stroke="#4E342E" stroke-width="2" />
+
+  <ellipse cx="220" cy="420" rx="25" ry="15" fill="#FF8A80" opacity="0.5" />
+  <ellipse cx="500" cy="420" rx="25" ry="15" fill="#FF8A80" opacity="0.5" />
+
+</svg>

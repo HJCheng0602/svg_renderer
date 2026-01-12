@@ -1,0 +1,38 @@
+<svg width="720" height="720" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="720" height="720" fill="#0B1021" />
+  
+  <circle cx="360" cy="360" r="300" fill="#00F0FF" fill-opacity="0.05" />
+
+  <path d="
+    M 160 60 L 560 60 L 660 160 L 660 560 L 560 660 L 160 660 L 60 560 L 60 160 Z
+  " fill="#151F32" stroke="#2C3E50" stroke-width="4" />
+
+  <path d="
+    M 360 60 L 360 120 
+    M 360 660 L 360 600
+    M 60 360 L 120 360
+    M 660 360 L 600 360
+    M 160 60 L 160 120
+    M 560 60 L 560 120
+    M 160 660 L 160 600
+    M 560 660 L 560 600
+  " stroke="#00F0FF" stroke-width="2" fill="none" stroke-opacity="0.3" />
+
+  <circle cx="360" cy="360" r="200" fill="none" stroke="#00F0FF" stroke-width="15" stroke-opacity="0.8" />
+  
+  <rect x="340" y="140" width="40" height="440" fill="#151F32" /> <rect x="140" y="340" width="440" height="40" fill="#151F32" /> <circle cx="360" cy="360" r="140" fill="#003344" fill-opacity="0.6" stroke="none" />
+  <circle cx="360" cy="360" r="110" fill="#005566" fill-opacity="0.6" stroke="#00FFFF" stroke-width="2" />
+  <circle cx="360" cy="360" r="70" fill="#00F0FF" fill-opacity="0.8" />
+  <circle cx="360" cy="360" r="40" fill="#FFFFFF" fill-opacity="0.9" /> <polygon points="360,220 350,240 370,240" fill="#FFFFFF" opacity="0.8" />
+  <polygon points="360,500 350,480 370,480" fill="#FFFFFF" opacity="0.8" />
+  <polygon points="220,360 240,350 240,370" fill="#FFFFFF" opacity="0.8" />
+  <polygon points="500,360 480,350 480,370" fill="#FFFFFF" opacity="0.8" />
+
+  <rect x="580" y="580" width="10" height="10" fill="#00F0FF" />
+  <rect x="600" y="580" width="10" height="10" fill="#00F0FF" opacity="0.5" />
+  <rect x="580" y="600" width="10" height="10" fill="#00F0FF" opacity="0.5" />
+  <rect x="620" y="580" width="10" height="10" fill="#00F0FF" opacity="0.2" />
+
+  <path d="M 60 160 L 360 160 L 660 560 L 160 560 Z" fill="#FFFFFF" fill-opacity="0.05" />
+
+</svg>

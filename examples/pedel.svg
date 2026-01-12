@@ -1,0 +1,41 @@
+<svg width="720" height="720" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="360" cy="360" r="320" fill="#2C3E50" stroke="#1A252F" stroke-width="10" />
+  
+  <circle cx="360" cy="360" r="300" fill="#F1C40F" stroke="#B7950B" stroke-width="5" />
+  
+  <circle cx="360" cy="360" r="280" fill="#1B1464" />
+  
+  <circle cx="360" cy="360" r="260" fill="none" stroke="#BDC3C7" stroke-width="2" stroke-opacity="0.5" />
+
+  <line x1="360" y1="80" x2="360" y2="640" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.1" />
+  <line x1="80" y1="360" x2="640" y2="360" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.1" />
+  <line x1="160" y1="160" x2="560" y2="560" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.1" />
+  <line x1="560" y1="160" x2="160" y2="560" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.1" />
+
+  <path d="
+    M 360 150 L 340 200 L 360 600 L 380 200 Z 
+    M 320 250 C 250 200 150 200 100 300 C 150 350 250 350 340 450 L 340 280 Z
+    M 400 250 C 470 200 570 200 620 300 C 570 350 470 350 380 450 L 380 280 Z
+  " fill="#ECF0F1" stroke="#F1C40F" stroke-width="4" />
+
+  <polygon points="360,80 375,120 420,120 385,150 400,190 360,165 320,190 335,150 300,120 345,120" 
+           fill="#F1C40F" stroke="#E67E22" stroke-width="2" />
+           
+  <polygon points="200,150 210,180 240,180 220,200 230,230 200,210 170,230 180,200 160,180 190,180" 
+           fill="#BDC3C7" opacity="0.8" />
+           
+  <polygon points="520,150 530,180 560,180 540,200 550,230 520,210 490,230 500,200 480,180 510,180" 
+           fill="#BDC3C7" opacity="0.8" />
+
+  <polygon points="200,550 520,550 560,650 360,620 160,650" 
+           fill="#C0392B" stroke="#922B21" stroke-width="3" />
+  
+  <polyline points="220,570 500,570 530,630 360,600 190,630 220,570" 
+            fill="none" stroke="#E74C3C" stroke-width="2" />
+
+  <path d="M 120 360 C 120 200 200 120 360 120 C 520 120 600 200 600 360 C 600 280 480 200 360 200 C 240 200 120 280 120 360 Z" 
+        fill="#FFFFFF" fill-opacity="0.15" stroke="none" />
+
+  <rect x="358" y="160" width="4" height="400" fill="#FFFFFF" fill-opacity="0.6" />
+
+</svg>

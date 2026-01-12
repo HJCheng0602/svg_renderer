@@ -1,0 +1,45 @@
+<svg width="720" height="720" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="720" height="720" fill="#FFEB3B" />
+  
+  <circle cx="100" cy="100" r="40" fill="#FFFFFF" opacity="0.4" />
+  <circle cx="620" cy="100" r="40" fill="#FFFFFF" opacity="0.4" />
+  <circle cx="100" cy="620" r="40" fill="#FFFFFF" opacity="0.4" />
+  <circle cx="620" cy="620" r="40" fill="#FFFFFF" opacity="0.4" />
+  <circle cx="360" cy="360" r="280" fill="#FFF9C4" opacity="0.5" /> <path d="M 220 260 C 220 160 250 160 280 260" fill="#FFB74D" stroke="#4E342E" stroke-width="8" />
+  <path d="M 500 260 C 500 160 470 160 440 260" fill="#FFB74D" stroke="#4E342E" stroke-width="8" />
+  
+  <path d="M 235 250 C 235 190 250 190 265 250" fill="#FFAB91" opacity="0.8" />
+  <path d="M 485 250 C 485 190 470 190 455 250" fill="#FFAB91" opacity="0.8" />
+
+  <ellipse cx="360" cy="400" rx="300" ry="240" fill="#FFFFFF" stroke="#4E342E" stroke-width="5" />
+
+  <path d="
+    M 120 400 
+    C 120 200 200 160 360 160 
+    C 520 160 600 200 600 400
+    C 550 400 500 300 360 300
+    C 220 300 170 400 120 400
+    Z" 
+    fill="#FFB74D" />
+
+  <circle cx="260" cy="420" r="25" fill="#3E2723" />
+  <circle cx="270" cy="412" r="8" fill="#FFFFFF" /> <circle cx="460" cy="420" r="25" fill="#3E2723" />
+  <circle cx="450" cy="412" r="8" fill="#FFFFFF" /> <ellipse cx="200" cy="460" rx="35" ry="20" fill="#FF8A80" opacity="0.6" />
+  <ellipse cx="520" cy="460" rx="35" ry="20" fill="#FF8A80" opacity="0.6" />
+
+  <path d="M 350 460 L 370 460 L 360 475 Z" fill="#F06292" />
+  
+  <path d="M 360 475 C 360 500 330 500 320 480 M 360 475 C 360 500 390 500 400 480" 
+        fill="none" stroke="#4E342E" stroke-width="4" stroke-linecap="round" />
+
+  <path d="
+    M 150 450 L 90 440
+    M 150 475 L 90 475
+    M 570 450 L 630 440
+    M 570 475 L 630 475
+  " fill="none" stroke="#6D4C41" stroke-width="3" stroke-linecap="round" opacity="0.8" />
+
+  <path d="M 260 620 C 260 580 300 580 300 620 Z" fill="#FFB74D" stroke="#4E342E" stroke-width="4" />
+  <path d="M 420 620 C 420 580 460 580 460 620 Z" fill="#FFFFFF" stroke="#4E342E" stroke-width="4" />
+
+</svg>
